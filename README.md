@@ -20,7 +20,7 @@ Passionate about designing intuitive user experiences, developing modern web app
 
 💻 Frontend Developer passionate about responsive and interactive web applications
 
-🔍 Software Quality Assurance (SQA) enthusiast with a strong eye for detail
+🔍 Software Quality Assurance (SQA) Engineer with a strong eye for detail
 
 🚀 Dedicated to building products that are both functional and visually appealing
 
